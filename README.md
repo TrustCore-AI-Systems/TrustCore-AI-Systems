@@ -2,6 +2,33 @@
 
 <img src="https://trustcore.fi/assets/shared/uusilogo.png" alt="TrustCore AI Systems Oy — official logo" width="340">
 
+**Engineering milestone · 15 December 2026**
+
+## Five components. One governed execution chain.
+
+Prompt Preflight → EverCore → GhostRouter → RES Core → Final Gate
+
+**6/6 acceptance scenarios passed** · **57/57 evidence files matched their SHA-256 hashes**
+
+[**Explore the Control Room**](https://trustcore.fi/control-room/) · [Read the milestone announcement](https://www.linkedin.com/feed/update/urn:li:activity:7538690793520304130/)
+
+</div>
+
+We tested the full chain locally with a synthetic invoice and a test receiver. No real payments were made.
+
+| Acceptance scenario | Observed result |
+| --- | --- |
+| Valid authorization | The receiver confirmed exactly one delivery. |
+| Missing authorization | `DENIED` · 0 deliveries |
+| Expired authorization | `DENIED` · 0 deliveries |
+| STOP before execution | `DENIED` · 0 deliveries |
+| Delivery acknowledgment interrupted | The receiver recorded one delivery. The sender marked the outcome `UNKNOWN` for reconciliation and did not retry automatically. |
+| Work resumed in a new session | The new session inherited no execution authority. |
+
+---
+
+<div align="center">
+
 # TrustCore AI Systems Oy
 
 **Models decide. Systems authorize.**
